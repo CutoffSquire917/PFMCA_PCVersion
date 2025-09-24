@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PFMCA_PCVersion", "PFMCA_PCVersion\PFMCA_PCVersion.csproj", "{1C5A30C0-83B4-42BC-91A5-DFE491027ECD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonalFinanceManagementConsoleApplication", "PersonalFinanceManagementConsoleApplication\PersonalFinanceManagementConsoleApplication.csproj", "{76798D0F-5894-43CA-A65A-8C52ED030E16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C5A30C0-83B4-42BC-91A5-DFE491027ECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C5A30C0-83B4-42BC-91A5-DFE491027ECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C5A30C0-83B4-42BC-91A5-DFE491027ECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C5A30C0-83B4-42BC-91A5-DFE491027ECD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76798D0F-5894-43CA-A65A-8C52ED030E16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76798D0F-5894-43CA-A65A-8C52ED030E16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76798D0F-5894-43CA-A65A-8C52ED030E16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76798D0F-5894-43CA-A65A-8C52ED030E16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21A0558C-C5BF-4CDE-BE2D-4CF381DED13B}
+	EndGlobalSection
+EndGlobal
